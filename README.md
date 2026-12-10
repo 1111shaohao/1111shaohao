@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo1.png" width="88" alt="Logo" />
+  <img src="./f4730f40-b67f-4f3f-8e00-4fe1e120e85e.png" width="88" alt="Logo" />
   <h1>Hi there, I'm 1111shaohao 👋</h1>
   <p><b>AIGC 全栈架构师 · 扩散模型推理与训练引擎核心开发者 · 高性能视觉系统工程师</b></p>
 
